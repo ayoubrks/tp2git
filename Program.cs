@@ -11,8 +11,6 @@ namespace MyConsole
             Console.WriteLine("  options: ");
             Console.WriteLine("    -a, --argument    Does something");
             Console.WriteLine("    -b required       Does something with required");
-            Console.WriteLine("    -c, --command required");
-            Console.WriteLine("    -d [optlistitem1 optlistitem2]");
             Console.ReadKey();
         }
     }
